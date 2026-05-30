@@ -1,14 +1,14 @@
 # 4-K-Z
 <div align="center">
 
-# ⚡ Gadreel ⚡
+#  4KZ 
 
 ```txt
 ╔══════════════════════════════╗
-║ Discord Bots                 ║
-║ Python Development           ║
-║ Project Zomboid Servers      ║
-║ Automation Tools             ║
+║ ☆                            ║
+║ ☆                            ║
+║ ☆                            ║
+║ ☆                            ║
 ╚══════════════════════════════╝
 ```
 
